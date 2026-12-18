@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>骑友互动 · 骑有此理海南篇</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     实验六 · 起始文件（班级信息采集页）
+     ------------------------------------------------------------
+     HTML 结构已经搭好，本次只写 css/style.css 的第 7 分区（TODO D）。
+     动手前请先读懂表单这 6 行的结构差异：
+       · 文本框 / 下拉框 / 多行文本 —— <label> + 控件，各占一行；
+       · 单选 / 复选 —— 一个 .order-label（说明文字，不可点）
+                      + 一个 .choices（选项组，里面每个 label 各包一个 input）。
+     为什么不把单选也写成 <label>+<input>？因为单选是"一组"，
+     并且圆框只有十几像素，绝不能和 180px 宽的文本框一样处理。
+     ============================================================ -->
+
+<header>
+  <h1>骑有此理 · 海南篇</h1>
+</header>
+
+<nav>
+  <ul class="nav">
+    <li><a href="index.html">骑行首页</a>
+      <ul class="sub-nav">
+        <li><a href="index.html#intro">骑行介绍</a></li>
+        <li><a href="index.html#scenery">沿途风光</a></li>
+        <li><a href="index.html#vlog">骑行vlog</a></li>
+      </ul>
+    </li>
+    <li><a href="route.html">环岛路线</a>
+      <ul class="sub-nav">
+        <li><a href="route.html#overview">路线总览</a></li>
+        <li><a href="route.html#stage">分段路线</a></li>
+        <li><a href="route.html#daily">每日详解</a></li>
+        <li><a href="route.html#tips">骑行贴士</a></li>
+      </ul>
+    </li>
+    <li><a href="news.html">打卡同款</a>
+      <ul class="sub-nav">
+        <li><a href="news.html#spot">同款打卡点</a></li>
+        <li><a href="news.html#photo">同款机位</a></li>
+        <li><a href="news.html#gear">装备清单</a></li>
+        <li><a href="news.html#guide">打卡攻略</a></li>
+      </ul>
+    </li>
+    <li class="active"><a href="signup.html">骑友互动</a>
+      <ul class="sub-nav">
+        <li><a href="signup.html#schedule">活动排期</a></li>
+        <li><a href="signup.html#stats">参与统计</a></li>
+        <li><a href="signup.html#join">互动报名</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+<div class="banner">
+  <img src="images/banner.jpg" alt="海南环岛骑行">
+</div>
+<div class="container">
+
+<h2 id="schedule">一、环岛骑友活动排期表</h2>
+
+<table class="table-plain">
+  <caption><strong>吴磊环海南岛 · 骑友活动排期表</strong></caption>
+  <thead>
+    <tr>
+      <th scope="col">时段</th>
+      <th scope="col">星期四</th>
+      <th scope="col">星期五</th>
+      <th scope="col">星期六</th>
+      <th scope="col">星期日</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">上午</th>
+      <td>骑行安全培训</td>
+      <td rowspan="2" style="text-align:center;vertical-align:middle;">自行规划</td>
+      <td>环岛路线说明会</td>
+      <td>装备检查与调试</td>
+    </tr>
+    <tr>
+      <th scope="row">下午</th>
+      <td>骑友见面会</td>
+      <td colspan="2">打卡同款分享会</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr><td colspan="5">适用时间：2026~2027 年度环岛季</td></tr>
+  </tfoot>
+</table>
+ 
+ <style>
+    /* ===== 本页知识点：三行 CSS 让表格有边框 ===== */
+    .table-plain {
+      border-collapse: collapse;      /* ① 相邻边框合并成一条线 */
+    }
+    .table-plain th,
+    .table-plain td {
+      border: 1px solid #888;         /* ② 给每个格子加边框 */
+      padding: 6px 12px;              /* ③ 内容与边框留点距离 */
+    }
+    .table-plain th {
+      background: #e2eee9;            /* 表头加个底色区分 */
+    
+    }
+    .table-plain caption {
+      font-weight: bold;
+      padding: 6px 0;
+    }
+    /* 不加 border-collapse 的对比 */
+    .table-separate { border-collapse: separate; border-spacing: 2px; }
+    .table-separate th, .table-separate td { border: 1px solid #888; padding: 6px 12px; }
+  </style>
+
+<h2 id="stats">二、骑友参与情况统计</h2>
+
+<table class="table-plain" >
+  <caption>环岛骑友参与情况</caption>
+  <thead>
+    <tr>
+      <th scope="col">项目</th>
+      <th scope="col">人数</th>
+      <th scope="col">占比</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">报名总人数</th><td>42</td><td>100%</td></tr>
+    <tr><th scope="row">完成东线打卡</th><td>27</td><td>64%</td></tr>
+    <tr><th scope="row">完成全程环岛</th><td>15</td><td>36%</td></tr>
+  </tbody>
+  <tfoot>
+    <tr><td colspan="3">数据截至 2026 年 12 月</td></tr>
+  </tfoot>
+</table>
+
+<h2 id="join">三、骑友互动报名表</h2>
+
+<!-- TODO 8：method 已经写好，检查一下是不是 post；
+              action="#" 表示提交到当前页（课堂上不接后端，正常） -->
+<form action="#" method="post">
+
+  <!-- ---------- 分组一：基本信息 ---------- -->
+  <fieldset>
+    <legend>骑友基本信息</legend>
+  <label for="nickname">骑友昵称：</label>
+  <input type="text" id="nickname" name="nickname" required><br><br>
+             <label for="fanid">骑友编号：</label>
+             <input type="text" id="riderid" name="riderid" pattern="[0-9]{10}" placeholder="10位数字" required><br><br>
+             <label for="email">邮箱：</label>
+             <input type="email" id="email" name="email" required><br><br>
+             <label for="likedate">加入日期：</label>
+             <input type="date" id="joindate" name="joindate">
+    <!-- TODO 9：这一组要放 4 个控件，每个都要有 <label>
+               ① 姓名：<input type="text" name="name" required>
+               ② 学号：10 位数字 → pattern="[0-9]{10}"，加 placeholder="10 位数字"，required
+               ③ 邮箱：用 HTML5 新类型 type="email"，required
+               ④ 入学日期：用 type="date"
+               写法两种都行：
+                 <label for="s-name">姓名：</label><input id="s-name" ...>
+               或 <label>姓名：<input ...></label> -->
+
+  </fieldset>
+
+
+  <!-- ---------- 分组二：其他信息 ---------- -->
+  <fieldset>
+    <legend>骑行偏好与互动</legend>
+    <label>骑行角色：</label>
+     <input type="radio" name="role" value="leader" checked>领骑
+     <input type="radio" name="role" value="follower">随行
+     <input type="radio" name="role" value="member">新手
+     <br><br>
+     <!-- 复选框 -->
+     <label>兴趣路段：</label>
+     <input type="checkbox" name="segment" value="east">东线海岸
+     <input type="checkbox" name="segment" value="west">西线落日
+     <input type="checkbox" name="segment" value="full">环岛全程
+     <br><br>
+     <!-- 下拉 -->
+      <label>期盼打卡项：</label>
+     <select name="level">
+         <option value="1">品尝同款美食</option>
+         <option value="2">体验海底潜水</option>
+         <option value="3" selected>观看火箭发射</option>
+     </select>
+     <br><br>
+     <!-- 多行文本 -->
+     <label>想留下的话：</label>
+     <textarea name="msg" rows="3" cols="40"></textarea>
+     <br><br>
+     <!-- 两个按钮 -->
+      <button type="submit">提交报名</button>
+      <button type="reset">重填</button>  
+
+    <!-- TODO 10：单选按钮（性别）
+                要求：两个 radio，name 必须相同才能互斥，其中一个加 checked -->
+
+    <!-- TODO 11：复选框（擅长方向）
+                要求：至少 3 个 checkbox，name 相同，value 各不相同 -->
+
+    <!-- TODO 12：下拉列表（班级）+ 多行文本 + 两个按钮
+                a) <select name="cls"> 里放 3 个 option，其中「软件工程2班」加 selected
+                b) <textarea name="msg" rows="3" cols="40"></textarea>
+                   注意：默认值写在标签内容里，不是 value 属性
+                c) 两个按钮，type 都要写：
+                   <button type="submit">提交报名</button>
+                   <button type="reset">重填</button> -->
+
+  </fieldset>
+
+</form>
+
+<footer>
+  <p>© 2026 吴磊骑友此理.环海南岛篇</p>
+</footer>
+
+
+</body>
+</html>

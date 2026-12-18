@@ -1,0 +1,508 @@
+
+/*通配符，选中页面所有标签/
+
+/* ===== 0. 基础重置 ===== */
+
+* {
+  margin: 0;   
+  padding: 0;  
+  box-sizing: border-box; 
+}
+ul { list-style: none; }
+img { display: block; max-width: 100%; }
+/* ===== 1. 全局 ===== */
+body {
+  font-family: "微软雅黑", Arial, sans-serif;
+  font-size: 20px;
+  color: #333;
+  background: #f5f6f7;
+  line-height: 1.6;
+}
+a { text-decoration: none; color: inherit; }
+
+caption {
+  font-weight: bold;
+  padding: 12px 0;
+  font-size: 22px;
+}
+
+/*h1 {
+  color: #1e40af;
+  border-bottom: 3px solid #1e40af;
+  padding-bottom: 8px;
+}
+
+
+/* ===== 2. 表格 ===== */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td {
+  border: 1px solid #bbb;
+  padding: 8px 12px;
+  text-align: left;
+}
+th {
+  background: #e2eee9;
+}
+tbody tr:nth-child(even) {
+  background: #fafbfc;
+}
+tfoot td {
+  color: #777;
+  font-size: 15px;
+}
+
+/* ===== 3. 版心卡片 ===== */
+
+header {
+  background: linear-gradient(90deg, #1fb36e, #2bb3c0);
+  padding: 0 24px;
+}
+h1 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 700;
+  padding: 16px 0;
+  border-bottom: none;
+}
+
+/*.container {
+  width: 920px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+fieldset {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+}
+
+/* ===== 4. 导航 ===== */
+.nav a {
+    display: block;
+    padding: 10px 0;          /* 热区变高，hover 才明显 */
+}
+.nav .active a {              /* 当前页常亮 */
+    background: #eaf1f6;
+    color: #41e6a6;
+}
+
+.nav {
+  list-style: none;
+  overflow: hidden;
+  padding-left: 0;
+}
+.nav li {
+  float: left;
+  width: 120px;
+}
+.nav a {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  padding: 8px 0;
+}
+.nav a:link {
+  color: #333;
+}
+.nav a:visited {
+  color: #555;
+}
+.nav a:hover {
+  background: #1e40af;
+  color: #fff;
+}
+.nav a:active {
+  background: #16348f;
+  color: #fff;
+}
+
+/* ===== 班级新闻news.html =====*/
+ .container {
+  width: 920px;
+  margin: 20px 0 20px 40px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.main-left {
+  float: left;
+  width: 1080px;
+  box-sizing: border-box;
+}
+
+
+h1 {
+  color: #1e40af;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #dbe7fe;
+  margin: 12px 0 20px;
+}
+
+
+/* 大标题：环岛路线总览 / 打卡同款·跟着吴磊骑海南 */
+
+/* 小标题：01分段路线 / 01同款打卡点 */
+h3 {
+    font-size: 21px;
+    font-weight: bold;
+    color: #224488;
+}
+/* tab选项卡文字（01 02 03） */
+.tab {
+    font-size: 19px;
+}
+/* 正文、表格里面的文字 */
+p, td, th {
+    font-size: 18px;
+}
+
+
+
+
+/* 目录：本页核心是锚点跳转 */
+.toc {
+  background: #f3f4f6;
+  border-left: 4px solid #1e40af;
+  padding: 12px 20px;
+}
+.toc a {
+  color: #1e40af;
+  text-decoration: none;
+  margin-right: 12px;
+}
+.toc a:hover {
+  text-decoration: underline;
+}
+
+h2 {
+  color: #1e40af;
+  margin-top: 40px;
+}
+article p {
+  line-height: 1.8;
+}
+
+/* 定义列表：dt 术语 + dd 描述 */
+dt {
+  font-weight: bold;
+  margin-top: 12px;
+  color: #111827;
+}
+dd {
+  margin: 4px 0 4px 24px;
+  line-height: 1.7;
+  color: #374151;
+}
+
+/* 图片链接（缩略图点击放大） */
+a.thumb {
+  display: inline-block;   /* 两张缩略图左右并排 */
+}
+a.thumb img {
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border: 1px solid #cbd5e1;
+}
+
+.back {
+  margin-top: 48px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+  font-size: 16px;
+}
+.back a {
+  color: #1e40af;
+  margin-right: 16px;
+}
+
+/* ============================================================
+   以下为第九章实验 TODO 区
+   ============================================================ */
+
+/* ===== 5. 电子相册 ===== */
+/* TODO B2：#album 去圆点 + 居中；li 行内块 + 定宽 + 顶对齐；
+   .ph 色块高 80px 圆角；ph1~ph8 八种底色；#album a 四态 */
+/* 在这里写代码 */
+#album {
+    list-style: none;
+    padding-left: 0;
+    text-align: center;      /* 让行内块整体居中 */
+}
+#album li {
+    display: inline-block;   /* 不脱流、能设宽高 */
+    width: 190px;
+    margin: 8px;
+    vertical-align: top;     /* 内容不齐时顶对齐 */
+}
+.ph {                          /* "照片"色块 */
+    height: 150px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+    overflow: hidden;
+
+}
+.ph img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.ph1 { background: #1e40af; }  .ph2 { background: #059669; }
+.ph3 { background: #dc2626; }  .ph4 { background: #d97706; }
+.ph5 { background: #7c3aed; }  .ph6 { background: #0e7490; }
+.ph7 { background: #be185d; }  .ph8 { background: #4d7c0f; }
+#album a { text-decoration: none; color: #333; font-size: 16px; }
+#album a:visited { color: #999; }
+#album a:hover   { color: #dc2626; }
+
+/* ===== 6. 参数表 ===== */
+/* TODO C：.spec 沿用全局表格线；thead 底色；tbody 悬停行 */
+/* 提示：全局 table 已有 collapse 和 td 边框，这里只补差异部分 */
+/* 在这里写代码 */
+.spec { border-collapse: collapse; width: 100%; }
+.spec th, .spec td { border: 1px solid #bbb; padding: 8px 12px; }
+.spec thead th { background: #eef2f7; }
+.spec tbody tr:nth-child(even) { background: #fafbfc; }
+.spec tbody tr:hover { background: #fff7e6; }   /* 悬停行 */
+
+/* ===== 7. 表单排版 ===== */
+/* TODO D：.order 行容器；.order > label 与 .order-label 浮动定宽右对齐；
+   文本类控件（text/email/date/select/textarea）浮动定宽；
+   单选 / 复选单独处理，不能和文本框一起定宽；
+   :focus 高亮；submit 按钮三件套。
+
+   ⚠ 坑 1（选择器抓错人）：
+      写 .order input { width:180px } 会把单选圆框、复选方框也一起撑成 180px
+      宽的盒子，选项文字被挤散。改用 input[type="text"] 这类属性选择器按类型分。
+
+   ⚠ 坑 2（本次排错题，必修）：
+      .order 里全是浮动子元素，如果不管它，父元素高度会塌成 0，
+      几个表单行会互相叠在一起。写完用 F12 选中某个 .order，
+      看盒模型高度是多少，再回忆 8.11 节学过的两种清浮动办法，自己修好。 */
+/* 在这里写代码 */
+.order {
+    margin: 7px 0;
+}
+
+/* 行首标签：定宽 + 右对齐，冒号连成一条竖线
+   取 100px 是因为最长一行"想对老师说："约 98px，80px 会折行 */
+.order > label,.order-label {
+    float: left;
+    width: 100px;
+    text-align: right;
+    line-height: 30px;
+}
+.order input[type="text"],
+.order input[type="email"],
+.order input[type="date"],
+.order select {
+    float: left;
+    width: 180px;
+    height: 30px;
+    margin-left: 10px;
+}
+.order textarea {
+    float: left;
+    width: 420px;
+    margin-left: 10px;
+}
+
+/* ===== 8. 主页布局 ===== */
+/* TODO E：main 左浮动 640px；aside 右浮动 220px + 底色圆角；
+   footer clear:both 居中 */
+/* 在这里写代码 */
+ .container {
+  width: 920px;
+  margin: 20px 0 20px 40px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.main-left {
+  float: left;
+  width: 1080px;
+  box-sizing: border-box;
+}
+
+aside {
+  float: right;
+  width: 220px;
+  background: #f0f4f8;
+  border-radius: 8px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+aside h3 {
+  margin: 6px 0 8px;
+}
+
+aside ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+aside a {
+  text-decoration: none;
+  color: #1e40af;
+}
+
+aside a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  clear: both;
+  text-align: center;
+  color: #888;
+  padding: 16px 0;
+}
+table.spec {
+  float: none;
+  width: 100%;
+  box-sizing: border-box;
+}   
+/* ===== 横幅banner大图 ===== */
+.banner{
+    margin:0;
+}
+.banner img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 导航、header 全屏 */
+header, .nav{
+    width: 100%;
+}
+
+/* 下面内容区，限制宽度居中 */
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    overflow: hidden;
+    
+}
+/*骑行右图片*/
+.intro {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start; /* 改成顶部对齐，不再垂直居中 */
+}
+
+.intro-text p {
+  text-align: left;  /* 强制段落文字靠左 */
+}
+
+.intro-imgs img {
+  width: 370px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+intro {
+    display: flex;
+    gap:24px;
+    align-items: flex-start;
+}
+.intro-text {
+    /* 这里控制文字区域宽度 */
+    flex: 2;   /* 改成2，原来大概率是1，文字区域占比变大，文字能铺开更长 */
+}
+.intro-imgs {
+    flex:1.6;
+    display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+
+.intro-wrap {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.intro-main {
+  flex: 1;
+  min-width: 0;
+
+}
+
+.intro-side {
+  width: 260px;    /* 右侧栏固定宽度 */
+  flex-shrink: 0;
+  margin-left:auto;
+  box-sizing: border-box;
+}
+
+.intro-images {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.intro-images img {
+  width: 220px;
+  height: auto;
+}
+
+/* ===== 9. 二级下拉导航 ===== */
+/* 一级 li 定位，作为下拉层的参照物；覆盖 hidden 并手动清浮动 */
+.nav { overflow: visible; }
+.nav::after { content: ""; display: block; clear: both; }
+.nav > li { position: relative; }
+
+/* 二级菜单：默认隐藏，悬停一级项时展开 */
+.sub-nav {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 100;
+  width: 168px;
+  background: #fff;
+  border: 1px solid #d8e3f0;
+  border-radius: 0 0 6px 6px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .12);
+}
+.nav > li:hover > .sub-nav{
+    display: block;
+ }
+
+/* 子项重置：去掉一级 li 的浮动和固定宽度 */
+.sub-nav li { float: none; width: auto; }
+
+/* 子链接样式，并覆盖 .nav a:hover 与 .nav .active a 的继承影响 */
+.sub-nav a,
+.nav > li.active .sub-nav a {
+  display: block;
+  text-align: left;
+  padding: 9px 14px;
+  font-size: 16px;
+  color: #333;
+  background: #fff;
+  white-space: nowrap;
+}
+.sub-nav a:hover,
+.nav > li.active .sub-nav a:hover {
+  background: #eaf1f6;
+  color: #1e40af;
+}
+
+
+
